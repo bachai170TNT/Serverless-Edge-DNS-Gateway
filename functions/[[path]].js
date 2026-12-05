@@ -2,7 +2,7 @@
 const UPSTREAM_PRIMARY = 'https://akc490p73g.cloudflare-gateway.com/dns-query';
 const UPSTREAM_FALLBACK = 'https://30wnmsxy8e.cloudflare-gateway.com/dns-query';
 const UPSTREAM_GEO_BYPASS = 'https://dns.quad9.net/dns-query'; // Re-resolve without ECS when geo-block returns loopback
-const UPSTREAM_TIMEOUT = 5000;
+const UPSTREAM_TIMEOUT = 1500;
 
 // Refresh interval for ALL lists (blocklist, allowlists, private TLDs, redirect rules)
 const ALL_LISTS_REFRESH_INTERVAL = 3600000; // 1 hour
